@@ -1,24 +1,48 @@
-## 📚 Documentation
+---
 
-- [Home](Home)
-- [Architecture](Architecture)
-- [3D World](3D-World)
-- [2D Fallback](2D-Fallback)
+### 🌐 Interactive 3D Journey Portfolio  
+*Technical Documentation*
+
+---
+
+## 🧭 Overview
+
+➤ [🏠 Home](Home)  
+➤ [🏗 Architecture](Architecture)
+
+---
+
+## 🌍 Experience Layers
+
+➤ [🪐 3D World](3D-World)  
+➤ [📱 2D Fallback](2D-Fallback)
+
+---
 
 ## ⚡ Performance & Rendering
 
-- [Performance Strategy](Performance)
-- [Rendering Decisions](Rendering)
-- [Device Detection](Device-Detection)
+➤ [🚀 Performance Strategy](Performance)  
+➤ [🎨 Rendering Decisions](Rendering)  
+➤ [🧠 Device Detection](Device-Detection)
+
+---
 
 ## 🧱 Assets & Pipeline
 
-- [Assets Pipeline](Assets-Pipeline)
+➤ [🛠 Assets Pipeline](Assets-Pipeline)
 
-## 🚀 Deployment
+---
 
-- [Deployment](Deployment)
+## 🚀 Delivery
 
-## 🛣️ Project Direction
+➤ [📦 Deployment](Deployment)
 
-- [Roadmap](Roadmap)
+---
+
+## 🛣 Future Direction
+
+➤ [🧩 Roadmap](Roadmap)
+
+---
+
+<sub>Designed with performance, accessibility, and scalability in mind.</sub>
