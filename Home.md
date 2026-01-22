@@ -1,18 +1,12 @@
-# Interactive 3D Journey Portfolio — Documentation
+# 📖 Wiki & Documentation
 
-This wiki documents the technical architecture, rendering decisions, and performance strategies behind the **Interactive 3D Journey Portfolio**.
+Welcome to the documentation for the **Interactive 3D Journey Portfolio**. This wiki provides an in-depth look at the project's architecture, components, and implementation details.
 
-The project is designed as a **device-adaptive web experience**, delivering an immersive 3D world on capable devices while ensuring a fast and accessible 2D interface on lower-end hardware.
+## Sections
 
-## Contents
-- [Architecture](Architecture)
-- [3D World](3D-World)
-- [2D Fallback](2D-Fallback)
-- [Performance Strategy](Performance)
-- [Rendering Decisions](Rendering)
-- [Assets Pipeline](Assets-Pipeline)
-- [Device Capability Detection](Device-Detection)
-- [Deployment](Deployment)
-- [Roadmap](Roadmap)
-
-> The README provides a high-level overview. This Wiki focuses on *how and why* decisions were made.
+- [Architecture](Architecture.md) - Device-Adaptive Architecture details.
+- [3D Experience](3D_Experience.md) - Earth component, state machine, and animations.
+- [2D Experience](2D_Experience.md) - Mobile view, components, and styling.
+- [State Management](State_Management.md) - Zustand store structure.
+- [Assets](Assets.md) - 3D models and images.
+- [Troubleshooting](Troubleshooting.md) - Common issues and fixes.
