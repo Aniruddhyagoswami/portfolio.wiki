@@ -8,8 +8,8 @@ This wiki provides an in-depth look at the project's architecture, components, a
 ## 📂 Sections
 
 - [[Architecture]] — Device-adaptive architecture details  
-- [[3D Experience]] — Earth component, state machine, and animations  
-- [[2D Experience]] — Mobile view, components, and styling  
-- [[State Management]] — Zustand store structure  
+- [[3D_Experience]] — Earth component, state machine, and animations  
+- [[2D_Experience]] — Mobile view, components, and styling  
+- [[State_Management]] — Zustand store structure  
 - [[Assets]] — 3D models, textures, audio  
 - [[Troubleshooting]] — Common issues and fixes  
